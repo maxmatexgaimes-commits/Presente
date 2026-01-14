@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Max ❤️ Andrelly</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #e0c3fc);
+  color: #4a2c3a;
+  text-align: center;
+}
+
+header {
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 2.7em;
+  margin-bottom: 10px;
+}
+
+header p {
+  max-width: 650px;
+  margin: auto;
+  font-size: 1.2em;
+}
+
+section {
+  background: rgba(255,255,255,0.92);
+  margin: 25px;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+h2 {
+  color: #d63384;
+  margin-bottom: 15px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.caption {
+  font-size: 0.9em;
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+iframe {
+  border-radius: 18px;
+  margin-top: 15px;
+}
+
+footer {
+  padding: 35px;
+  font-size: 0.9em;
+  opacity: 0.85;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Max ❤️ Andrelly</h1>
+  <p>
+    Esse site não é só um presente.<br>
+    É um pedacinho do meu coração feito só pra você.
+  </p>
+</header>
+
+<section>
+  <h2>🌸 Como tudo começou</h2>
+  <p>
+    Entre conversas simples, risadas sem sentido,
+    jogos, vergonha e zoeiras,
+    algo começou a nascer.
+    Sem perceber, sem pressa…
+    quando vimos, já era amor.
+  </p>
+</section>
+
+<section>
+  <h2>✨ O que faz tudo ser especial</h2>
+  <p>
+    Não são só os momentos grandes,
+    são os pequenos:
+    as mensagens,
+    o cuidado,
+    o apoio nos dias difíceis,
+    e esse jeito único que só você tem.
+  </p>
+</section>
+
+<section>
+  <h2>🌍 Sonhos juntos</h2>
+  <p>
+    Um dia a gente ainda vai ver as sakuras no Japão,
+    rir de tudo,
+    tirar fotos bobas
+    e lembrar que tudo começou aqui.
+    Sonhar com você já faz tudo valer a pena.
+  </p>
+</section>
+
+<section>
+  <h2>🎵 Nossa música</h2>
+  <p>Essa música combina com tudo que eu sinto por você.</p>
+
+  <iframe width="300" height="170"
+    src="https://www.youtube.com/embed/2Vv-BfVoq4g?autoplay=1&mute=1"
+    allow="autoplay; encrypted-media"
+    allowfullscreen>
+  </iframe>
+
+  <p style="font-size:0.85em; margin-top:10px;">
+    (Se quiser trocar a música, eu troco por qualquer uma ❤️)
+  </p>
+</section>
+
+<section>
+  <h2>📸 Nossos momentos</h2>
+
+  <div class="gallery">
+    <div>
+      <img src="foto1.jpg">
+      <div class="caption">Meu sorriso fica mais fácil quando estou com você 💕</div>
+    </div>
+
+    <div>
+      <img src="foto2.jpg">
+      <div class="caption">Seu jeitinho bobo é uma das coisas que eu mais amo 🥰</div>
+    </div>
+
+    <div>
+      <img src="foto3.jpg">
+      <div class="caption">Momentos simples, mas com você tudo fica especial ✨</div>
+    </div>
+
+    <div>
+      <img src="foto4.jpg">
+      <div class="caption">Entre risadas e caras engraçadas… é assim que eu quero sempre 💖</div>
+    </div>
+
+    <div>
+      <img src="foto5.jpg">
+      <div class="caption">Cada foto guarda um pedacinho da nossa história 📖</div>
+    </div>
+
+    <!-- Se tiver mais fotos, é só copiar esse bloco -->
+  </div>
+</section>
+
+<section>
+  <h2>💌 Pra você</h2>
+  <p>
+    Obrigado por ser quem você é.
+    Obrigado por cada momento,
+    cada conversa,
+    cada cuidado.
+    Eu te amo mais do que consigo explicar.
+  </p>
+</section>
+
+<footer>
+  Feito com amor, carinho e um coração cheio 💖
+</footer>
+
+</body>
+</html>￼EnterYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Max ❤️ Andrelly</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #e0c3fc);
+  color: #4a2c3a;
+  text-align: center;
+}
+
+header {
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 2.7em;
+  margin-bottom: 10px;
+}
+
+header p {
+  max-width: 650px;
+  margin: auto;
+  font-size: 1.2em;
+}
+
+section {
+  background: rgba(255,255,255,0.92);
+  margin: 25px;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+h2 {
+  color: #d63384;
+  margin-bottom: 15px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.caption {
+  font-size: 0.9em;
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+iframe {
+  border-radius: 18px;
+  margin-top: 15px;
+}
+
+footer {
+  padding: 35px;
+  font-size: 0.9em;
+  opacity: 0.85;
+}
+</style>
+</head>
